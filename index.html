@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronômetro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>⏱️ Cronômetro</h1>
+        <div class="display" id="display">00:00:00</div>
+        <div class="buttons">
+            <button class="start" id="startBtn" onclick="start()">Iniciar</button>
+            <button class="pause" id="pauseBtn" onclick="pause()">Pausar</button>
+            <button class="reset" onclick="reset()">Reiniciar</button>
+            <button class="reset" onclick="lap()">Volta</button>
+        </div>
+        <div class="laps" id="laps"></div>
+<script src="script.js"></script>
+</body>
+</html>
